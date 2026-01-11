@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\91982\\Desktop\\DataStructureDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8257240-C826-4EAD-946E-BC22D532E988}|DataStructureDemo\\DataStructureDemo.csproj|c:\\users\\91982\\desktop\\datastructuredemo\\datastructuredemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8257240-C826-4EAD-946E-BC22D532E988}|DataStructureDemo\\DataStructureDemo.csproj|solutionrelative:datastructuredemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8257240-C826-4EAD-946E-BC22D532E988}|DataStructureDemo\\DataStructureDemo.csproj|c:\\users\\91982\\desktop\\datastructuredemo\\datastructuredemo\\queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8257240-C826-4EAD-946E-BC22D532E988}|DataStructureDemo\\DataStructureDemo.csproj|solutionrelative:datastructuredemo\\queue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8257240-C826-4EAD-946E-BC22D532E988}|DataStructureDemo\\DataStructureDemo.csproj|c:\\users\\91982\\desktop\\datastructuredemo\\datastructuredemo\\stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8257240-C826-4EAD-946E-BC22D532E988}|DataStructureDemo\\DataStructureDemo.csproj|solutionrelative:datastructuredemo\\stack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8257240-C826-4EAD-946E-BC22D532E988}|DataStructureDemo\\DataStructureDemo.csproj|c:\\users\\91982\\desktop\\datastructuredemo\\datastructuredemo\\linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8257240-C826-4EAD-946E-BC22D532E988}|DataStructureDemo\\DataStructureDemo.csproj|solutionrelative:datastructuredemo\\linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8257240-C826-4EAD-946E-BC22D532E988}|DataStructureDemo\\DataStructureDemo.csproj|c:\\users\\91982\\desktop\\datastructuredemo\\datastructuredemo\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8257240-C826-4EAD-946E-BC22D532E988}|DataStructureDemo\\DataStructureDemo.csproj|solutionrelative:datastructuredemo\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:212674062:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Queue.cs",
+              "DocumentMoniker": "C:\\Users\\91982\\Desktop\\DataStructureDemo\\DataStructureDemo\\Queue.cs",
+              "RelativeDocumentMoniker": "DataStructureDemo\\Queue.cs",
+              "ToolTip": "C:\\Users\\91982\\Desktop\\DataStructureDemo\\DataStructureDemo\\Queue.cs",
+              "RelativeToolTip": "DataStructureDemo\\Queue.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowBEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T13:02:15.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Stack.cs",
+              "DocumentMoniker": "C:\\Users\\91982\\Desktop\\DataStructureDemo\\DataStructureDemo\\Stack.cs",
+              "RelativeDocumentMoniker": "DataStructureDemo\\Stack.cs",
+              "ToolTip": "C:\\Users\\91982\\Desktop\\DataStructureDemo\\DataStructureDemo\\Stack.cs",
+              "RelativeToolTip": "DataStructureDemo\\Stack.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T12:53:31.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LinkedList.cs",
+              "DocumentMoniker": "C:\\Users\\91982\\Desktop\\DataStructureDemo\\DataStructureDemo\\LinkedList.cs",
+              "RelativeDocumentMoniker": "DataStructureDemo\\LinkedList.cs",
+              "ToolTip": "C:\\Users\\91982\\Desktop\\DataStructureDemo\\DataStructureDemo\\LinkedList.cs",
+              "RelativeToolTip": "DataStructureDemo\\LinkedList.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T12:50:03.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Node.cs",
+              "DocumentMoniker": "C:\\Users\\91982\\Desktop\\DataStructureDemo\\DataStructureDemo\\Node.cs",
+              "RelativeDocumentMoniker": "DataStructureDemo\\Node.cs",
+              "ToolTip": "C:\\Users\\91982\\Desktop\\DataStructureDemo\\DataStructureDemo\\Node.cs",
+              "RelativeToolTip": "DataStructureDemo\\Node.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T12:47:52.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\91982\\Desktop\\DataStructureDemo\\DataStructureDemo\\Program.cs",
+              "RelativeDocumentMoniker": "DataStructureDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\91982\\Desktop\\DataStructureDemo\\DataStructureDemo\\Program.cs",
+              "RelativeToolTip": "DataStructureDemo\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T12:46:45.219Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
